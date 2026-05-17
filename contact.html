@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Taha Iftikhar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">Taha Iftikhar</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a class="active" href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <p class="eyebrow">Contact</p>
+            <h1>Let's Build Something Useful</h1>
+            <p>Send a message about a project idea, internship opportunity, or collaboration request.</p>
+        </section>
+
+        <section class="contact-layout">
+            <div class="card">
+                <h2>Contact Details</h2>
+                <p>Email: taha.iftikhar.dev@example.com</p>
+                <p>Phone: +92 300 1234567</p>
+                <p>Availability: Freelance projects, university projects, and junior software roles.</p>
+            </div>
+
+            <form class="card contact-form" id="contactForm">
+                <label for="name">Your Name</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input id="email" name="email" type="email" placeholder="Enter your email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+
+                <button class="button primary" type="submit">Send Message</button>
+                <p class="status" id="formStatus"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Taha Iftikhar. Personal portfolio website.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

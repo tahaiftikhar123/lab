@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Taha Iftikhar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">Taha Iftikhar</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a class="active" href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <p class="eyebrow">Selected work</p>
+            <h1>Projects I Implemented</h1>
+            <p>These sample projects show my work in web design, database systems, and JavaScript tools.</p>
+        </section>
+
+        <section class="filters">
+            <button class="filter-button active" data-filter="all" type="button">All</button>
+            <button class="filter-button" data-filter="web" type="button">Web</button>
+            <button class="filter-button" data-filter="data" type="button">Data</button>
+            <button class="filter-button" data-filter="tool" type="button">Tools</button>
+        </section>
+
+        <section class="grid two">
+            <article class="card project" data-category="web">
+                <div class="project-number teal">01</div>
+                <h2>Student Attendance Portal</h2>
+                <p>A responsive portal for teachers to mark attendance, manage classes, and view daily reports.</p>
+                <p class="tags">HTML | CSS | JavaScript | ASP.NET</p>
+            </article>
+
+            <article class="card project" data-category="data">
+                <div class="project-number coral">02</div>
+                <h2>Expense Tracker System</h2>
+                <p>A budgeting app that records income, expenses, categories, and monthly summaries.</p>
+                <p class="tags">JavaScript | SQL | Charts</p>
+            </article>
+
+            <article class="card project" data-category="web">
+                <div class="project-number navy">03</div>
+                <h2>Digital Literacy Website</h2>
+                <p>An informational website about password safety, privacy, phishing, and responsible browsing.</p>
+                <p class="tags">HTML | CSS | Accessibility</p>
+            </article>
+
+            <article class="card project" data-category="tool">
+                <div class="project-number gold">04</div>
+                <h2>Task Reminder App</h2>
+                <p>A small browser tool for adding tasks, setting priorities, and saving reminders locally.</p>
+                <p class="tags">Vanilla JS | Local Storage</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Taha Iftikhar. Personal portfolio website.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
